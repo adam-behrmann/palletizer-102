@@ -8,7 +8,7 @@
     }
   ],
   "visibility": "private",
-  "url": "",
+  "url": "https://github.com/adam-behrmann/palletizer-102",
   "description": "Modular generic service: palletizer",
   "markdown_link": "README.md",
   "entrypoint": "dist/main",
